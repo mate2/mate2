@@ -8,9 +8,9 @@
   <text x="20" y="30" font-size="15" font-family="Segoe UI, sans-serif"
         fill="#e6edf3" font-weight="bold">Claude Code — last 7 days</text>
   <text x="20" y="50" font-size="11" font-family="Segoe UI, sans-serif"
-        fill="#8b949e">1m active</text>
-  <g clip-path="url(#claude-bar-clip)"></g>
-  <line x1="20" y1="128.0" x2="400" y2="128.0" stroke="#21262d" stroke-width="1" /><g font-family="Segoe UI, sans-serif">
+        fill="#8b949e">3m active</text>
+  <g clip-path="url(#claude-bar-clip)"><rect x="20.0" y="70" width="380.0" height="22" fill="#d9551a" /></g>
+  <circle cx="175.1" cy="100" r="4" fill="#d9551a" /><text x="185.1" y="104" font-size="11" font-family="Segoe UI, sans-serif" fill="#e6edf3">Opus 100%</text><line x1="20" y1="128.0" x2="400" y2="128.0" stroke="#21262d" stroke-width="1" /><g font-family="Segoe UI, sans-serif">
     <rect x="20" y="156" width="16" height="16" rx="3" fill="none" stroke="#e6edf3" stroke-width="1.6" />
     <text x="28" y="168" font-size="10" font-weight="bold" fill="#e6edf3" text-anchor="middle">::</text>
     <text x="44" y="169" font-size="15" font-weight="bold" fill="#e6edf3">Code::Stats</text>
